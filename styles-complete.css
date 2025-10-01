@@ -473,7 +473,7 @@ body {
 
 .service-badge {
     position: absolute;
-    top: -0.5rem;
+    top: -1.45rem;
     left: 50%;
     transform: translateX(-50%);
     background: linear-gradient(135deg, #22c55e 0%, #06b6d4 100%);
@@ -506,6 +506,7 @@ body {
     font-weight: 700;
     color: #1f2937;
     margin-bottom: 1rem;
+    white-space: nowrap;
 }
 
 .service-card p {
