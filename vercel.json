@@ -1,0 +1,12 @@
+{
+  "buildCommand": "echo 'Site estático - sem build necessário'",
+  "outputDirectory": ".",
+  "installCommand": "echo 'Sem dependências para instalar'",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

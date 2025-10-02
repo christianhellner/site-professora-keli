@@ -1,23 +1,13 @@
 {
   "name": "site-keli",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Site da Professora Keli Patrícia - Educação Infantil e Anos Iniciais",
+  "main": "index.html",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "echo 'Site estático - sem build necessário'",
+    "start": "echo 'Abra o arquivo index.html no navegador'"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devDependencies": {
-    "tailwindcss": "^4.1.13",
-    "vite": "^5.4.0"
-  },
-  "dependencies": {
-    "aos": "^2.3.4",
-    "lucide-react": "^0.544.0",
-    "swiper": "^12.0.2"
-  }
+  "keywords": ["educação", "professora", "anos iniciais", "educação infantil"],
+  "author": "Professora Keli Patrícia",
+  "license": "ISC"
 }
