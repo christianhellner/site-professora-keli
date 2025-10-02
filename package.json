@@ -4,6 +4,7 @@
   "description": "Site da Professora Keli Patrícia - Educação Infantil e Anos Iniciais",
   "main": "index.html",
   "scripts": {
+    "dev": "npx live-server --port=3000 --open=/index.html",
     "build": "echo 'Site estático - sem build necessário'",
     "start": "echo 'Abra o arquivo index.html no navegador'"
   },
